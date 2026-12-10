@@ -1,15 +1,14 @@
 # Boost X Daily — 10 December 2026
 
-Entry for the make.fun bounty
-[boost-x-daily-20261210-2000](https://make.fun/bounty/boost-x-daily-20261210-2000):
-four quote posts from [@ChangchangL3](https://x.com/ChangchangL3) boosting
-make.fun's newest posts on X.
+[![make.fun](https://make.fun/badge/boost-x-daily-20261210-2000.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+[![Rank](https://make.fun/badge/boost-x-daily-20261210-2000/tatoolsobed/boost-x-daily-20261210-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+[![Reward](https://make.fun/badge/boost-x-daily-20261210-2000/tatoolsobed/boost-x-daily-20261210-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+
+Entry for the [make.fun](https://make.fun/bounty/boost-x-daily-20261210-2000) bounty "Boost make.fun's newest posts on X" (boost-x-daily-20261210-2000): four quote posts from [@ChangchangL3](https://x.com/ChangchangL3) boosting make.fun's newest posts on X. Referral code: c2znqw98 — https://make.fun/r/c2znqw98
 
 ## Files
 
-- `main.ts` — entry program (Node 22, standard library only). It reads
-  `POSTS.json`, checks it holds 1–4 well-formed X post addresses with no
-  duplicate status id, and copies it byte-for-byte to the output directory.
+- `main.ts` — entry program (Node 22, standard library only). It reads `POSTS.json`, checks it holds 1–4 well-formed X post addresses with no duplicate status id, and copies it byte-for-byte to the output directory.
 - `POSTS.json` — the four quote posts (short format, one line).
 - `LICENSE` — MIT.
 
